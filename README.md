@@ -26,6 +26,10 @@ There is no wallet connection and no signature. The site only reads public on-ch
 
 <p align="center"><img src="docs/screens/06-mobile.jpg" width="300" alt="Montra Sky on a phone"></p>
 
+## Launch film
+
+<p align="center"><a href="https://github.com/ashanomage/montra-sky/releases/download/v1.0.0/montra-sky-film-1080p.mp4">Watch the 38 second launch film, 1080p, MP4</a></p>
+
 ## Features
 
 - **A star for every holder.** Around 1.2 million wallets, each drawn at the token it holds most, on a four arm spiral ordered by launch time. MONTRA sits in the core and the burn core ring tracks buybacks.
