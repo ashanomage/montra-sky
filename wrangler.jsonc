@@ -1,0 +1,6 @@
+{
+  // Montra Sky: static Cloudflare Pages site + /api/img logo proxy. Live data comes from the VPS API.
+  "name": "montrasky",
+  "pages_build_output_dir": "dist",
+  "compatibility_date": "2026-11-01"
+}

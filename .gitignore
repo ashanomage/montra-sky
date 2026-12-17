@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.wrangler/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+sky.db
+sky.db-*
+data/
+snap/
+.capture/

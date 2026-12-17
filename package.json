@@ -1,0 +1,9 @@
+{
+  "name": "montra-sky",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": { "dev": "vite --port 5192 --host 127.0.0.1", "build": "vite build" },
+  "dependencies": { "d3-force": "^3.0.0", "react": "^19.3.1", "react-dom": "^19.3.1", "three": "^0.187.0" },
+  "devDependencies": { "@types/d3-force": "^3.0.10", "@types/react": "^19.3.3", "@types/react-dom": "^19.3.0", "@types/three": "^0.187.0", "@vitejs/plugin-react": "^6.3.1", "typescript": "^5.9.3", "vite": "^8.4.2" }
+}
